@@ -16,6 +16,7 @@ ORDER BY total_trips DESC, last_name;
 -- W3
 SELECT trip_id, last_name, start_station, duration_mins FROM trips
 JOIN members ON members.member_id = trips.member_id
+WHERE duration_mins > 60
 GROUP BY trip_id
 ORDER BY duration_mins DESC;
 
